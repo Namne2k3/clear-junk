@@ -1,0 +1,11 @@
+node_modules/
+test/
+.gitignore
+.DS_Store
+Thumbs.db
+*.log
+.env
+.idea/
+.vscode/
+coverage/
+plan.md
